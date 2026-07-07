@@ -1,0 +1,29 @@
+# ==========================================
+# Data Engineering Cargo Guardrails
+# ==========================================
+# Block all local raw data payload extractions and directory dumps
+outputs/
+data/
+*.json
+*.csv
+*.log
+
+# ==========================================
+# Python Runtime & System Garbage Filters
+# ==========================================
+# Block local execution cache modules
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Block virtual environment layers
+venv/
+ENV/
+env/
+
+# Block operating system configuration logs
+.DS_Store
+Thumbs.db
